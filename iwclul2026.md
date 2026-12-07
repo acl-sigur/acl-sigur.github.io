@@ -52,6 +52,7 @@ You may also contribute to the event by submitting a lightning talk. Lightning t
 # IWCLUL 2026 Programme
 
 **The 11th International Workshop on Computational Linguistics for Uralic Languages**  
+Ludwigstraße 16<br>
 Munich, Germany, 9–11 December 2026
 
 ## Wednesday, 9 December 2026 — Projects in Munich
