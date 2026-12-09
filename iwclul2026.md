@@ -68,6 +68,7 @@ Location: Ludwigstraße 16 (Bayerische Staatsbibliothek), Gärtnersaal
 |---|---|
 | 09:00–09:10 | *Opening words* |
 | **09:10–09:35** | **Lightning talks** |
+| Chair | Jack Rueter |
 | 09:10–09:15 | Taking Endangered Languages to LLM Era with UralicNLP Agentic Skills |
 | 09:15–09:20 | Weinbergers Lautmaschinen for Hungarian: Rules as Didactic Tools |
 | 09:20–09:25 | Automatic exercise generation for speakers and learners of Uralic languages |
@@ -76,6 +77,7 @@ Location: Ludwigstraße 16 (Bayerische Staatsbibliothek), Gärtnersaal
 | 09:35–10:35 | "Digital Archaeology: Documenting forgotten practices".<br>*Plenary talk by Jeremy Bradley* |
 | 10:35–11:05 | *Coffee break* |
 | **11:05–12:45** | **Session 1: Infrastructure, documentation and corpora** |
+| Chair | Ksenia Shagal |
 | 11:05–11:25 | UralicMCP within infrastructure of the Language Bank of Finland<br>*Niko Partanen, Erik Axelson, Mika Hämäläinen, Jack Rueter* |
 | 11:25–11:45 | Valery Chernetsov’s materials in a new diachronic corpus of Northern Mansi<br>*Daria Zhornik, Timofey Arkhangelskiy, Lorenz Staudacher* |
 | 11:45–12:05 | The order of subject, object, and verb in Hill Mari: A corpus-based study<br>*Irina Khomchenkova, Daria Belova* |
@@ -84,6 +86,7 @@ Location: Ludwigstraße 16 (Bayerische Staatsbibliothek), Gärtnersaal
 | 12:45–13:05 | The Specialized Information Service for Russian, East and Southeast European Studies: Infrastructure and Services for Finno-Ugric Studies<br>*Jakob Reuster* |
 | 13:05–14:35 | *Lunch break* |
 | **14:35–15:55** | **Session 2: Speech recognition and synthesis** |
+| Chair | Timofey Arkhangelskiy |
 | 14:35–14:55 | Automatic Speech Recognition for Tundra Nenets: an exploratory study with limited transcribed data<br>*Nikolett Mus, Morgane Bona Pellissier, Aleksandra Miletić* |
 | 14:55–15:15 | Hungarian Speech Recognition From Machine-Transcribed Vojvodina Broadcasts: What Helped, What Did Not, and Why<br>*Anirudh Anil, Andela Acic* |
 | 15:15–15:35 | Training and Comparative Evaluation of Speech Generation Models for the Mansi Language<br>*Maria Satina, Odilzhon Negmatuloev, Mikhail Rusanov, Danil Shidlovskij, Vladislav Shulgin, Galina Kondina* |
@@ -97,18 +100,21 @@ Location: Geschwister-Scholl-Platz 1 (LMU main building), room A 214.
 | Time | |
 |---|---|
 | **09:00–10:20** | **Session 3: Text processing and dialect data** |
+| Chair | Jeremy Bradley |
 | 09:00–09:20 | Rule-based methods for pre-processing text for Uralic text-to-speech<br>*Flammie A Pirinen* |
 | 09:20–09:40 | Hybrid Grapheme-to-Phoneme Model for Low-Resource Finnic Languages<br>*Sidharth Bildikar, Ezra Dubnicoff, David Yu, Abdelrahim Qaddoumi* |
 | 09:40–10:00 | Exploring Documentary Collections through Metadata: Examples from Kildin Sámi<br>*Sven Esser* |
 | 10:00–10:20 | What Stylometry can tell us about Sprachproben?<br>*Ilya Egorov* |
 | 10:20–10:50 | *Coffee break* |
 | **10:50–12:10** | **Session 4: Language models and rule-based tools** |
+| Chair | Ilya Egorov |
 | 10:50–11:10 | Do Rule-Based Tools Help LLMs Translate Endangered Uralic Languages in the Prompt or over MCP?<br>*Iaroslav Chelombitko, Mika Hämäläinen* |
 | 11:10–11:30 | Grounding Encoders and Word Embeddings in FSTs and Dictionaries for Uralic Languages<br>*Khalid Alnajjar, Jack Rueter, Mika Hämäläinen, Niko Partanen* |
 | 11:30–11:50 | Open-Source FUTO Keyboard Layouts and Predictive Text for a Few Endangered Languages<br>*Mika Hämäläinen, Jack Rueter, Khalid Alnajjar* |
 | 11:50–12:10 | Evidence-State Extraction in Finnish and English: Controlled and Exploratory Tests of Drone-Style Reports<br>*Yehor Tereshchenko, Mika Hämäläinen* |
 | 12:10–13:40 | *Lunch break* |
 | **13:40–15:20** | **Session 5: Hungarian and Finnish corpora and semantics** |
+| Chair | Janine Siewert |
 | 13:40–14:00 | The Corpus of Hungarian Lyrical Poetry: A Manually Annotated Multi-Layer Resource<br>*Péter Horváth, Róbert Kopcsák, Noémi Prótár, Kata Heller, Emese K. Molnár, Gábor Simon, Márton Mészáros, Szilárd Tátrai* |
 | 14:00–14:20 | ELTE Novel Corpus: An Extensive Machine- and Human Annotated Corpus of Hungarian Novels<br>*Tímea Borbála Bajzát, Péter Horváth, Péter Kundráth, Bence Vétek, Emma Takács, Zsófia Fellegi, Balázs Indig, Bence Vida, Gábor Palkó* |
 | 14:20–14:40 | How I Met Hungarian Derivative Suffixes: Applying Mosaic Method for Describing Constructions at the Interface of Morphology and Syntax<br>*Balázs Indig, Tímea Borbála Bajzát* |
