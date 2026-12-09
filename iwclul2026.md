@@ -52,17 +52,17 @@ You may also contribute to the event by submitting a lightning talk. Lightning t
 # IWCLUL 2026 Programme
 
 **The 11th International Workshop on Computational Linguistics for Uralic Languages**  
-Ludwigstraße 16<br>
 Munich, Germany, 9–11 December 2026
 
 ## Wednesday, 9 December 2026 — Projects in Munich
-
+Location: Amalienstraße 73A, room 114
 | Time | |
 |---|---|
 | 16:00–16:10 | *Welcome* |
 | 16:10–19:00 | *Munich projects* |
 
 ## Thursday, 10 December 2026
+Location: Ludwigstraße 16 (Bayerische Staatsbibliothek), Gärtnersaal
 
 | Time | |
 |---|---|
@@ -73,7 +73,7 @@ Munich, Germany, 9–11 December 2026
 | 09:20–09:25 | Automatic exercise generation for speakers and learners of Uralic languages |
 | 09:25–09:30 | LangJack v1.0: Bringing Finite-State Uralic Language Tools into the Browser |
 | 09:30–09:35 | Digitizing Old Literary Southern Saami |
-| 09:35–10:35 | *Plenary talk by Jeremy Bradley* |
+| 09:35–10:35 | "Digital Archaeology: Documenting forgotten practices".<br>*Plenary talk by Jeremy Bradley* |
 | 10:35–11:05 | *Coffee break* |
 | **11:05–12:45** | **Session 1: Infrastructure, documentation and corpora** |
 | 11:05–11:25 | UralicMCP within infrastructure of the Language Bank of Finland<br>*Niko Partanen, Erik Axelson, Mika Hämäläinen, Jack Rueter* |
@@ -92,6 +92,7 @@ Munich, Germany, 9–11 December 2026
 | 16:25–18:25 | *Visit to the Bavarian State Library* |
 
 ## Friday, 11 December 2026
+Location: Geschwister-Scholl-Platz 1 (LMU main building), room A 214.
 
 | Time | |
 |---|---|
