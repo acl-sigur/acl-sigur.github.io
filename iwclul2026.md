@@ -56,7 +56,8 @@ Munich, Germany, 9–11 December 2026
 
 ## Wednesday, 9 December 2026 — Projects in Munich
 Location: Amalienstraße 73A, room 114
-| Time | |
+
+| Time |  |
 |---|---|
 | 16:00–16:10 | *Welcome* |
 | 16:10–19:00 | *Munich projects* |
