@@ -10,7 +10,7 @@ The 11th International Workshop on Computational Linguistics for Uralic Language
 
 
 <div style="margin-left: 50px; margin-bottom: 32px; margin-top: 32px;">
-  <button name="button" onclick="location.href='proceedings2026.pdf'" >Proceedings (draft)</button> <span style="padding-left: 32px;"></span> 
+  <button name="button" onclick="location.href='https://aclanthology.org/volumes/2026.iwclul-1/'" >Proceedings</button> <span style="padding-left: 32px;"></span> 
 </div>
 
 
